@@ -1,13 +1,60 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <h2>hello</h2>
-    <script src="script.js"></script>
-</body>
-</html>
+<!-- ======================= HTML ======================= -->
+<div class="split">
+  <aside class="hero">
+    <div class="hero__art">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="grid"></div>
+    </div>
+    <div class="hero__copy">
+      <h1>Welcome aboard</h1>
+      <p>Build, explore, and ship faster. Join our community today.</p>
+    </div>
+  </aside>
+<link rel="stylesheet" href="style.css">
+  <main class="panel">
+    <nav class="tabs" role="tablist" aria-label="Authentication">
+      <button class="tab is-active" role="tab" aria-selected="true" aria-controls="login" id="tab-login">Log in</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="signup" id="tab-signup">Sign up</button>
+    </nav>
+
+    <div class="card3d" aria-live="polite">
+      <!-- Front: Login -->
+      <section class="face face--front" id="login" role="tabpanel" aria-labelledby="tab-login">
+        <form class="form" novalidate>
+          <div class="field">
+            <input id="login-email" type="email" required placeholder=" " autocomplete="email" />
+            <label for="login-email">Email</label>
+          </div>
+          <div class="field">
+            <input id="login-password" type="password" required placeholder=" " autocomplete="current-password" />
+            <label for="login-password">Password</label>
+            <a class="field__link" href="#">Forgot?</a>
+          </div>
+          <button class="btn" type="submit">Log in</button>
+          <p class="hint">No account? <a href="#" data-switch="signup">Create one</a></p>
+        </form>
+      </section>
+
+      <!-- Back: Sign Up -->
+      <section class="face face--back" id="signup" role="tabpanel" aria-labelledby="tab-signup" aria-hidden="true">
+        <form class="form" novalidate>
+          <div class="field">
+            <input id="signup-name" type="text" required placeholder=" " autocomplete="name" />
+            <label for="signup-name">Full name</label>
+          </div>
+          <div class="field">
+            <input id="signup-email" type="email" required placeholder=" " autocomplete="email" />
+            <label for="signup-email">Email</label>
+          </div>
+          <div class="field">
+            <input id="signup-password" type="password" required minlength="6" placeholder=" " autocomplete="new-password" />
+            <label for="signup-password">Create password</label>
+          </div>
+          <button class="btn" type="submit">Create account</button>
+          <p class="hint">Already have an account? <a href="#" data-switch="login">Log in</a></p>
+        </form>
+      </section>
+    </div>
+  </main>
+</div>
